@@ -8,12 +8,12 @@ export CXXFLAGS="-march=native -w -Wno-psabi -D_FILE_OFFSET_BITS=64"
 SCRIPT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Default values
-LIBXISF_COMMIT="v0.2.13"
-INDI_COMMIT="v2.2.4"
-INDI_3RD_COMMIT="v2.2.4"
-STELLAR_COMMIT="2.8"
-KSTARS_COMMIT="v2.9.8"
-PHD_COMMIT="v2.6.14"
+LIBXISF_COMMIT="v0.2.18"
+INDI_COMMIT="v2.2.6"
+INDI_3RD_COMMIT="v2.2.6"
+STELLAR_COMMIT="2.9"
+KSTARS_COMMIT=""
+PHD_COMMIT="v2.6.14dev1"
 
 INSTALL_INDI=false
 INSTALL_LIBXISF=false
@@ -349,7 +349,7 @@ if [ "$INSTALL_3RDPARTY" = true ]; then
 
   fi
   cd "$ROOTDIR"
-  rm -rf indi-3rdparty
+  # rm -rf indi-3rdparty
 else
   echo "Skipping custom INDI 3rd party installation"
 fi
