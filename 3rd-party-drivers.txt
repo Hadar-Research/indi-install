@@ -1,6 +1,8 @@
 # libs to install
 libasi
+libsvbony
 # My selected INDI drivers
 indi-asi
 indi-eqmod
+indi-svbony
 #indi-qhy (commented out)
